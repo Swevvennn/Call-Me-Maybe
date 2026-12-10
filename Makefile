@@ -25,4 +25,4 @@ lint-strict:
 	$(PY) -m mypy src --strict
 
 debug:
-	$(PY) -m pdb -m main
+	$(PY) -m pdb -m src
